@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+biopython
+numpy
+pandas
+scipy
+python-multipart
